@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creador de Prompts Inmobiliarios (Lite)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-bg': '#141414',
+              'brand-surface': '#1F1F1F',
+              'brand-border': '#333333',
+              'brand-text-primary': '#F5F5F5',
+              'brand-text-secondary': '#A3A3A3',
+              'brand-accent': '#EAB308',
+              'brand-accent-hover': '#CA8A04',
+            },
+          }
+        }
+      }
+    </script>
+    <!-- React Markdown Dependencies -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/react-markdown@8/react-markdown.min.js"></script>
+    <script src="https://unpkg.com/remark-gfm@3/remark-gfm.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "remark-gfm": "https://aistudiocdn.com/remark-gfm@^4.0.1",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-bg" style="background-image: radial-gradient(circle at top right, rgba(234, 179, 8, 0.03), transparent 40%), radial-gradient(circle at bottom left, rgba(234, 179, 8, 0.03), transparent 50%);">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "Creador de Prompts Inmobiliarios (Lite)",
+  "description": "Una aplicación para generar prompts detallados para la creación de contenido inmobiliario (texto, imagen y video) utilizando IA.",
+  "requestFramePermissions": []
+}
